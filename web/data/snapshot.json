@@ -1,19 +1,19 @@
 {
   "_comment": "Raw upstream holiday inputs only. No computed state: a state depends on the instant and the browser recomputes it. Bookkeeping for tools/snapshot.mjs; the page never reads this file.",
-  "generatedAt": 1793947111081,
-  "checkedAt": 1798697575398,
+  "generatedAt": 1798786032537,
+  "checkedAt": 1798786032537,
   "holidays": {
-    "2026": {
-      "url": "https://cdn.jsdelivr.net/gh/NateScarlet/holiday-cn@master/2026.json",
-      "etag": "W/\"12eb-9fbb5e8440492e60\"",
-      "sha256": "0dcfd8004351e132ce15e8444de4df123265b3f490f7e2f8346631122cb5b709",
-      "notModified": true
-    },
     "2027": {
       "url": "https://cdn.jsdelivr.net/gh/NateScarlet/holiday-cn@master/2027.json",
       "etag": "W/\"10a4-5a32baad0780b339\"",
       "sha256": "1dec7120abb4c328cc88bf596ac5ef448b5d674c1840fa244b2da4a303c1bb9d",
       "notModified": true
+    },
+    "2028": {
+      "url": "https://cdn.jsdelivr.net/gh/NateScarlet/holiday-cn@master/2028.json",
+      "etag": "W/\"ec-6ebd0d535e9b0c7a\"",
+      "sha256": "b49d474f52e69d7d845d6ddb4a32ba534cbd026ec2794d43a5358240d254d2a4",
+      "notModified": false
     }
   }
 }
